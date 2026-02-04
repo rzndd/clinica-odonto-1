@@ -1,0 +1,307 @@
+<%- include('../partials/head') %>
+
+<%- include('../components/hero', { 
+    titulo: 'Seu sorriso merece o melhor cuidado',
+    subtitulo: 'Tratamentos odontológicos modernos com profissionais altamente qualificados e um ambiente acolhedor pensado para o seu conforto.',
+    botaoTexto: 'Agende sua Consulta',
+    botaoLink: '/agendamento',
+    botaoSecundario: 'Conheça nossos serviços',
+    botaoSecundarioLink: '/servicos',
+    badge: 'Clínica premiada em excelência',
+    highlight: 'melhor cuidado',
+    stats: true
+}) %>
+
+<!-- Seção de Diferenciais -->
+<section class="section features">
+    <div class="container">
+        <div class="features-grid">
+            <div class="feature-item">
+                <div class="feature-icon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <circle cx="12" cy="8" r="7"/>
+                        <polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"/>
+                    </svg>
+                </div>
+                <h3>Experiência</h3>
+                <p>Mais de 10 anos cuidando de sorrisos com excelência</p>
+            </div>
+            <div class="feature-item">
+                <div class="feature-icon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <circle cx="12" cy="12" r="10"/>
+                        <line x1="12" y1="8" x2="12" y2="12"/>
+                        <line x1="12" y1="16" x2="12.01" y2="16"/>
+                    </svg>
+                </div>
+                <h3>Tecnologia</h3>
+                <p>Equipamentos de última geração para diagnósticos precisos</p>
+            </div>
+            <div class="feature-item">
+                <div class="feature-icon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/>
+                    </svg>
+                </div>
+                <h3>Cuidado</h3>
+                <p>Atendimento humanizado e ambiente acolhedor</p>
+            </div>
+            <div class="feature-item">
+                <div class="feature-icon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/>
+                    </svg>
+                </div>
+                <h3>Qualidade</h3>
+                <p>Materiais e técnicas de excelência certificados</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Seção de Serviços -->
+<section class="section services-section">
+    <div class="container">
+        <div class="section-header">
+            <span class="section-label">Nossos Serviços</span>
+            <h2 class="section-title">Tratamentos especializados para toda a família</h2>
+            <p class="section-subtitle">Oferecemos uma ampla gama de serviços odontológicos com tecnologia de ponta e profissionais qualificados.</p>
+        </div>
+        
+        <div class="services-grid">
+            <% servicos.forEach(function(servico) { %>
+                <%- include('../components/service-card', { servico }) %>
+            <% }); %>
+        </div>
+        
+        <div class="text-center">
+            <a href="/servicos" class="btn-secondary">Ver Todos os Serviços</a>
+        </div>
+    </div>
+</section>
+
+<!-- Seção Sobre -->
+<section class="section about-preview">
+    <div class="container">
+        <div class="about-grid">
+            <div class="about-content">
+                <span class="section-label">Sobre Nós</span>
+                <h2 class="section-title">Por que escolher a <%= clinica.nome %>?</h2>
+                <p>Nossa clínica combina tecnologia de ponta com um atendimento humanizado para proporcionar a melhor experiência aos nossos pacientes. Cada sorriso é único e merece um tratamento personalizado.</p>
+                <ul class="about-list">
+                    <li>
+                        <span class="about-list-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polyline points="20 6 9 17 4 12"/>
+                            </svg>
+                        </span>
+                        Profissionais altamente qualificados
+                    </li>
+                    <li>
+                        <span class="about-list-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polyline points="20 6 9 17 4 12"/>
+                            </svg>
+                        </span>
+                        Ambiente moderno e confortável
+                    </li>
+                    <li>
+                        <span class="about-list-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polyline points="20 6 9 17 4 12"/>
+                            </svg>
+                        </span>
+                        Atendimento personalizado
+                    </li>
+                    <li>
+                        <span class="about-list-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polyline points="20 6 9 17 4 12"/>
+                            </svg>
+                        </span>
+                        Facilidades de pagamento
+                    </li>
+                </ul>
+                <a href="/sobre" class="btn-primary">Conheça Nossa História</a>
+            </div>
+            <div class="about-image">
+                <div class="about-image-wrapper">
+                    <div class="about-image-placeholder">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/>
+                        </svg>
+                        <p>Imagem da Clínica</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Seção Equipe -->
+<section class="section team-section" style="background: var(--gradient-light);">
+    <div class="container">
+        <div class="section-header">
+            <span class="section-label">Nossa Equipe</span>
+            <h2 class="section-title">Profissionais dedicados ao seu bem-estar</h2>
+            <p class="section-subtitle">Conheça os especialistas que cuidam do seu sorriso com carinho e competência.</p>
+        </div>
+        
+        <div class="team-grid">
+            <% equipe.forEach(function(membro) { %>
+                <%- include('../components/team-card', { membro }) %>
+            <% }); %>
+        </div>
+    </div>
+</section>
+
+<!-- Seção Depoimentos -->
+<section class="section testimonials-section">
+    <div class="container">
+        <div class="section-header">
+            <span class="section-label">Depoimentos</span>
+            <h2 class="section-title">O que nossos pacientes dizem</h2>
+            <p class="section-subtitle">A satisfação dos nossos pacientes é nossa maior recompensa.</p>
+        </div>
+        
+        <div class="testimonials-grid">
+            <div class="testimonial-card">
+                <div class="testimonial-rating">
+                    <svg viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                    <svg viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                    <svg viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                    <svg viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                    <svg viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                </div>
+                <p class="testimonial-text">"Estava com medo de dentista há anos, mas o atendimento da OdontoSmile me fez superar isso. Profissionais incríveis e ambiente super acolhedor!"</p>
+                <div class="testimonial-author">
+                    <div class="testimonial-avatar">MF</div>
+                    <div>
+                        <strong>Maria Fernanda</strong>
+                        <span>Clareamento Dental</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="testimonial-card featured">
+                <div class="testimonial-rating">
+                    <svg viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                    <svg viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                    <svg viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                    <svg viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                    <svg viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                </div>
+                <p class="testimonial-text">"Fiz meu implante na OdontoSmile e o resultado ficou perfeito! A equipe é extremamente competente e atenciosa. Recomendo a todos!"</p>
+                <div class="testimonial-author">
+                    <div class="testimonial-avatar">CS</div>
+                    <div>
+                        <strong>Carlos Silva</strong>
+                        <span>Implante Dentário</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="testimonial-card">
+                <div class="testimonial-rating">
+                    <svg viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                    <svg viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                    <svg viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                    <svg viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                    <svg viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                </div>
+                <p class="testimonial-text">"Levei minha filha para a primeira consulta e ela amou! A Dra. Ana tem um jeito incrível com crianças. Agora ela pede para ir ao dentista!"</p>
+                <div class="testimonial-author">
+                    <div class="testimonial-avatar">JP</div>
+                    <div>
+                        <strong>Juliana Pereira</strong>
+                        <span>Odontopediatria</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Seção FAQ -->
+<section class="section faq-section" style="background: var(--gradient-light);">
+    <div class="container">
+        <div class="section-header">
+            <span class="section-label">Dúvidas Frequentes</span>
+            <h2 class="section-title">Perguntas Frequentes</h2>
+            <p class="section-subtitle">Tire suas principais dúvidas sobre nossos tratamentos.</p>
+        </div>
+        
+        <div class="faq-container">
+            <div class="faq-item">
+                <button class="faq-question">
+                    <span>A primeira consulta é realmente gratuita?</span>
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+                </button>
+                <div class="faq-answer">
+                    <p>Sim! A primeira avaliação é totalmente gratuita. Nela, fazemos um diagnóstico completo da sua saúde bucal e apresentamos as melhores opções de tratamento para o seu caso.</p>
+                </div>
+            </div>
+            
+            <div class="faq-item">
+                <button class="faq-question">
+                    <span>Quais formas de pagamento são aceitas?</span>
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+                </button>
+                <div class="faq-answer">
+                    <p>Aceitamos dinheiro, PIX, cartões de débito e crédito (em até 12x), e também trabalhamos com os principais convênios odontológicos. Consulte-nos sobre condições especiais!</p>
+                </div>
+            </div>
+            
+            <div class="faq-item">
+                <button class="faq-question">
+                    <span>Os tratamentos são dolorosos?</span>
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+                </button>
+                <div class="faq-answer">
+                    <p>Utilizamos técnicas modernas e anestesia de última geração para garantir o máximo conforto. A maioria dos pacientes relata não sentir dor durante os procedimentos.</p>
+                </div>
+            </div>
+            
+            <div class="faq-item">
+                <button class="faq-question">
+                    <span>Quanto tempo dura um clareamento dental?</span>
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+                </button>
+                <div class="faq-answer">
+                    <p>O resultado do clareamento pode durar de 1 a 3 anos, dependendo dos hábitos alimentares e de higiene do paciente. Oferecemos orientações para manter seu sorriso branco por mais tempo.</p>
+                </div>
+            </div>
+            
+            <div class="faq-item">
+                <button class="faq-question">
+                    <span>Atendem emergências?</span>
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+                </button>
+                <div class="faq-answer">
+                    <p>Sim! Temos horários reservados para emergências odontológicas. Em caso de dor aguda, trauma ou outros problemas urgentes, entre em contato pelo WhatsApp que daremos prioridade ao seu atendimento.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Seção CTA -->
+<section class="section cta-section">
+    <div class="container">
+        <div class="cta-content">
+            <h2>Pronto para transformar seu sorriso?</h2>
+            <p>Agende sua consulta agora e dê o primeiro passo para uma saúde bucal perfeita. A primeira avaliação é gratuita!</p>
+            <div class="cta-buttons">
+                <a href="/agendamento" class="btn-white btn-large">Agendar Consulta Gratuita</a>
+                <a href="https://wa.me/<%= clinica.whatsapp %>" target="_blank" class="btn-secondary btn-large">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="btn-icon">
+                        <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/>
+                    </svg>
+                    Falar no WhatsApp
+                </a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<%- include('../partials/footer') %>

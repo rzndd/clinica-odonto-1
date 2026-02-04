@@ -1,0 +1,116 @@
+<%- include('../partials/head') %>
+
+<%- include('../components/hero', { 
+    titulo: 'Política de Privacidade',
+    subtitulo: 'Saiba como tratamos seus dados pessoais de acordo com a LGPD.',
+    compact: true
+}) %>
+
+<section class="section privacy-page">
+    <div class="container">
+        <div class="privacy-content">
+            <p class="privacy-update">Última atualização: <%= new Date().toLocaleDateString('pt-BR') %></p>
+            
+            <h2>1. Introdução</h2>
+            <p>A <%= clinica.nome %> ("nós", "nosso" ou "Clínica") está comprometida em proteger sua privacidade. Esta Política de Privacidade explica como coletamos, usamos, divulgamos e protegemos suas informações pessoais quando você visita nosso site ou utiliza nossos serviços.</p>
+            
+            <h2>2. Informações que Coletamos</h2>
+            <p>Podemos coletar as seguintes informações pessoais:</p>
+            <ul>
+                <li><strong>Dados de Identificação:</strong> Nome, CPF, RG, data de nascimento</li>
+                <li><strong>Dados de Contato:</strong> Endereço, e-mail, telefone, WhatsApp</li>
+                <li><strong>Dados de Saúde:</strong> Histórico médico, alergias, medicamentos em uso, prontuário odontológico</li>
+                <li><strong>Dados de Navegação:</strong> IP, cookies, páginas visitadas, tempo de permanência</li>
+            </ul>
+            
+            <h2>3. Como Usamos suas Informações</h2>
+            <p>Utilizamos suas informações para:</p>
+            <ul>
+                <li>Prestar serviços odontológicos adequados</li>
+                <li>Agendar e confirmar consultas</li>
+                <li>Enviar lembretes de consultas e tratamentos</li>
+                <li>Manter seu prontuário atualizado</li>
+                <li>Cumprir obrigações legais e regulatórias</li>
+                <li>Melhorar nossos serviços e site</li>
+                <li>Enviar comunicações de marketing (com seu consentimento)</li>
+            </ul>
+            
+            <h2>4. Base Legal para Tratamento</h2>
+            <p>O tratamento de seus dados pessoais é realizado com base nas seguintes hipóteses legais da LGPD (Lei 13.709/2018):</p>
+            <ul>
+                <li><strong>Consentimento:</strong> Para envio de comunicações de marketing</li>
+                <li><strong>Execução de Contrato:</strong> Para prestação dos serviços contratados</li>
+                <li><strong>Obrigação Legal:</strong> Para cumprimento de normas do CFO e vigilância sanitária</li>
+                <li><strong>Tutela da Saúde:</strong> Para tratamentos e procedimentos odontológicos</li>
+            </ul>
+            
+            <h2>5. Compartilhamento de Dados</h2>
+            <p>Seus dados podem ser compartilhados com:</p>
+            <ul>
+                <li>Laboratórios de prótese e radiologia (quando necessário para o tratamento)</li>
+                <li>Operadoras de planos de saúde (para faturamento)</li>
+                <li>Autoridades públicas (quando exigido por lei)</li>
+                <li>Prestadores de serviços de TI (para manutenção de sistemas)</li>
+            </ul>
+            <p>Não vendemos ou alugamos suas informações pessoais a terceiros.</p>
+            
+            <h2>6. Cookies</h2>
+            <p>Utilizamos cookies para:</p>
+            <ul>
+                <li>Manter você conectado durante a navegação</li>
+                <li>Lembrar suas preferências</li>
+                <li>Analisar o tráfego do site</li>
+                <li>Melhorar a experiência de navegação</li>
+            </ul>
+            <p>Você pode configurar seu navegador para recusar cookies, mas isso pode afetar a funcionalidade do site.</p>
+            
+            <h2>7. Segurança dos Dados</h2>
+            <p>Implementamos medidas técnicas e organizacionais para proteger seus dados, incluindo:</p>
+            <ul>
+                <li>Criptografia de dados sensíveis</li>
+                <li>Controle de acesso baseado em funções</li>
+                <li>Backup regular de informações</li>
+                <li>Treinamento de funcionários sobre privacidade</li>
+            </ul>
+            
+            <h2>8. Seus Direitos</h2>
+            <p>Conforme a LGPD, você tem direito a:</p>
+            <ul>
+                <li>Confirmar a existência de tratamento de seus dados</li>
+                <li>Acessar seus dados</li>
+                <li>Corrigir dados incompletos ou desatualizados</li>
+                <li>Solicitar anonimização ou exclusão de dados desnecessários</li>
+                <li>Revogar consentimento</li>
+                <li>Solicitar portabilidade de dados</li>
+                <li>Obter informações sobre compartilhamento</li>
+            </ul>
+            <p>Para exercer seus direitos, entre em contato pelo e-mail: <strong><%= clinica.email %></strong></p>
+            
+            <h2>9. Retenção de Dados</h2>
+            <p>Seus dados serão mantidos pelo tempo necessário para:</p>
+            <ul>
+                <li>Prontuários odontológicos: mínimo de 20 anos (conforme CFO)</li>
+                <li>Dados fiscais: 5 anos</li>
+                <li>Dados de marketing: até revogação do consentimento</li>
+            </ul>
+            
+            <h2>10. Alterações nesta Política</h2>
+            <p>Podemos atualizar esta política periodicamente. Recomendamos que você revise esta página regularmente para estar ciente de quaisquer alterações.</p>
+            
+            <h2>11. Contato</h2>
+            <p>Para dúvidas sobre esta política ou sobre o tratamento de seus dados pessoais:</p>
+            <div class="privacy-contact">
+                <p><strong><%= clinica.nome %></strong></p>
+                <p><%= clinica.endereco %></p>
+                <p>Telefone: <%= clinica.telefone %></p>
+                <p>E-mail: <%= clinica.email %></p>
+            </div>
+            
+            <div class="privacy-acceptance">
+                <p>Ao utilizar nosso site e serviços, você concorda com esta Política de Privacidade.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<%- include('../partials/footer') %>

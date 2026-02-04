@@ -1,0 +1,58 @@
+<section class="hero <%= typeof compact !== 'undefined' && compact ? 'hero-compact' : '' %>">
+    <div class="container">
+        <div class="hero-content">
+            <% if (typeof badge !== 'undefined' && badge) { %>
+            <div class="hero-badge">
+                <span class="hero-badge-dot"></span>
+                <span class="hero-badge-text"><%= badge %></span>
+            </div>
+            <% } %>
+            
+            <h1 class="hero-title">
+                <% if (typeof highlight !== 'undefined' && highlight) { %>
+                    <%= titulo.split(highlight)[0] %><span class="hero-title-highlight"><%= highlight %></span><%= titulo.split(highlight)[1] || '' %>
+                <% } else { %>
+                    <%= titulo %>
+                <% } %>
+            </h1>
+            
+            <p class="hero-subtitle"><%= subtitulo %></p>
+            
+            <% if (typeof botaoTexto !== 'undefined' && botaoTexto) { %>
+            <div class="hero-actions">
+                <a href="<%= botaoLink %>" class="btn-white btn-large">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="btn-icon">
+                        <rect x="3" y="4" width="18" height="18" rx="2" ry="2"/>
+                        <line x1="16" y1="2" x2="16" y2="6"/>
+                        <line x1="8" y1="2" x2="8" y2="6"/>
+                        <line x1="3" y1="10" x2="21" y2="10"/>
+                    </svg>
+                    <%= botaoTexto %>
+                </a>
+                <% if (typeof botaoSecundario !== 'undefined' && botaoSecundario) { %>
+                <a href="<%= botaoSecundarioLink %>" class="btn-secondary" style="border-color: rgba(255,255,255,0.5); color: white;">
+                    <%= botaoSecundario %>
+                </a>
+                <% } %>
+            </div>
+            <% } %>
+            
+            <% if (typeof stats !== 'undefined' && stats) { %>
+            <div class="hero-stats">
+                <div class="hero-stat">
+                    <div class="hero-stat-number">10+</div>
+                    <div class="hero-stat-label">Anos de experiência</div>
+                </div>
+                <div class="hero-stat">
+                    <div class="hero-stat-number">5000+</div>
+                    <div class="hero-stat-label">Pacientes atendidos</div>
+                </div>
+                <div class="hero-stat">
+                    <div class="hero-stat-number">98%</div>
+                    <div class="hero-stat-label">Satisfação</div>
+                </div>
+            </div>
+            <% } %>
+        </div>
+    </div>
+</section>

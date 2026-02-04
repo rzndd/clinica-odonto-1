@@ -1,0 +1,14 @@
+<div class="service-card">
+    <div class="service-icon-wrapper" style="background: linear-gradient(135deg, <%= servico.cor || '#0ea5e9' %> 0%, <%= servico.cor || '#14b8a6' %> 100%);">
+        <%- include('./icons/' + (servico.icone || 'tooth')) %>
+    </div>
+    <h3 class="service-title"><%= servico.titulo %></h3>
+    <p class="service-description"><%= servico.descricao %></p>
+    <a href="/servicos/<%= servico.slug %>" class="service-link">
+        Saiba mais 
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="5" y1="12" x2="19" y2="12"/>
+            <polyline points="12 5 19 12 12 19"/>
+        </svg>
+    </a>
+</div>

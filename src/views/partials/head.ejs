@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="description" content="<%= clinica.nome %> - Clínica odontológica em Juiz de Fora com tratamentos modernos, implantes, ortodontia e profissionais qualificados. Agende sua consulta gratuita!">
+    <meta name="keywords" content="dentista juiz de fora, odontologia, clínica odontológica, implantes dentários, ortodontia, clareamento dental, aparelho ortodôntico, limpeza dental">
+    <meta name="author" content="<%= clinica.nome %>">
+    <meta name="theme-color" content="#0ea5e9">
+    <meta name="robots" content="index, follow">
+    <meta name="googlebot" content="index, follow">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://odontosmile.com.br<%= currentPath %>">
+    <meta property="og:title" content="<%= titulo %> | <%= clinica.nome %>">
+    <meta property="og:description" content="Clínica odontológica com tratamentos modernos e profissionais qualificados. Primeira consulta gratuita!">
+    <meta property="og:image" content="https://odontosmile.com.br/images/og-image.jpg">
+    <meta property="og:locale" content="pt_BR">
+    <meta property="og:site_name" content="<%= clinica.nome %>">
+    
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="<%= titulo %> | <%= clinica.nome %>">
+    <meta name="twitter:description" content="Clínica odontológica com tratamentos modernos e profissionais qualificados.">
+    <meta name="twitter:image" content="https://odontosmile.com.br/images/og-image.jpg">
+    
+    <!-- Canonical -->
+    <link rel="canonical" href="https://odontosmile.com.br<%= currentPath %>">
+    
+    <title><%= titulo %> | <%= clinica.nome %></title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+    
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="/css/styles.css">
+    <link rel="stylesheet" href="/css/components.css">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="/images/favicon.svg">
+    <link rel="apple-touch-icon" sizes="180x180" href="/images/favicon.svg">
+    
+    <!-- PWA Manifest -->
+    <link rel="manifest" href="/manifest.json">
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="default">
+    <meta name="apple-mobile-web-app-title" content="<%= clinica.nome %>">
+    
+    <!-- Schema.org para SEO Local -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Dentist",
+        "name": "<%= clinica.nome %>",
+        "image": "https://odontosmile.com.br/images/clinica.jpg",
+        "telephone": "<%= clinica.telefone %>",
+        "email": "<%= clinica.email %>",
+        "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "Rua das Flores, 123",
+            "addressLocality": "Juiz de Fora",
+            "addressRegion": "MG",
+            "postalCode": "36000-000",
+            "addressCountry": "BR"
+        },
+        "geo": {
+            "@type": "GeoCoordinates",
+            "latitude": -21.7642,
+            "longitude": -43.3496
+        },
+        "url": "https://odontosmile.com.br",
+        "openingHoursSpecification": [
+            {
+                "@type": "OpeningHoursSpecification",
+                "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+                "opens": "<%= horarios.semana.abertura %>",
+                "closes": "<%= horarios.semana.fechamento %>"
+            },
+            {
+                "@type": "OpeningHoursSpecification",
+                "dayOfWeek": "Saturday",
+                "opens": "<%= horarios.sabado.abertura %>",
+                "closes": "<%= horarios.sabado.fechamento %>"
+            }
+        ],
+        "priceRange": "$$",
+        "aggregateRating": {
+            "@type": "AggregateRating",
+            "ratingValue": "4.9",
+            "reviewCount": "127"
+        }
+    }
+    </script>
+</head>
+<body>
+    <!-- Skip to main content (Accessibility) -->
+    <a href="#main-content" class="skip-link">Pular para o conteúdo</a>
+    
+    <%- include('../components/header', { titulo }) %>
+    
+    <main class="main-content" id="main-content">

@@ -1,0 +1,19 @@
+# Robots.txt para OdontoSmile
+# https://odontosmile.com.br
+
+User-agent: *
+Allow: /
+
+# Sitemap
+Sitemap: https://odontosmile.com.br/sitemap.xml
+
+# Bloquear páginas de erro
+Disallow: /404
+Disallow: /error
+
+# Bloquear arquivos de sistema
+Disallow: /*.json$
+Disallow: /api/
+
+# Crawl-delay para não sobrecarregar
+Crawl-delay: 1
